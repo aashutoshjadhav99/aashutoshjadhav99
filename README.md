@@ -23,9 +23,8 @@ I focus on bridging the gap between local system environments and scalable cloud
 - 🔀 **DevOps Foundations:** Working with Git version control pipelines to track code changes, manage code branches, and automate workflows.
 - 🖥️**Docker:** Aspiring DevOps Engineer | Currently mastering Docker
 - ☸️ **Kubernetes:** Orchestrating clusters, managing pods, services, and deployments.
-- ![Jenkins](https://shields.io)
-- ![Jenkins](https://shields.io)
-- ![Jenkins](https://shields.io)
+- 🏗️ **Jenkins:** Building automated CI/CD pipelines, writing Declarative Jenkinsfiles, and streamlining build and deployment workflows.
+
 
 
 
