@@ -32,6 +32,5 @@ I focus on bridging the gap between local system environments and scalable cloud
 
 ---
 
-github-readme-stats.vercel.app/api?username=aashutoshjadhav99
 
 - 📧 **Email:** aashutoshjadhav99@gmail.com
