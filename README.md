@@ -32,13 +32,12 @@ I focus on bridging the gap between local system environments and scalable cloud
 
 ---
 
-### 📈 GitHub Analytics
-
 <p align="left">
-  <img src="https://vercel.app" alt="GitHub Stats" width="400"/>
+  <img src="https://aashutoshjadhav99" alt="GitHub Stats" width="400"/>
+  
+</p>
+<p align="left">
+  <img src="https://aashutoshjadhav99" alt="Top Languages" width="350"/>
 </p>
 
----
-
-### 🌐 Connect With Me
 - 📧 **Email:** aashutoshjadhav99@gmail.com
