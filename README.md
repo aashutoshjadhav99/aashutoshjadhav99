@@ -30,6 +30,4 @@ I focus on bridging the gap between local system environments and scalable cloud
 
 ---
 
-[![GitHubCard](https://githubcard.com/aashutoshjadhav99.svg)](https://githubcard.com/aashutoshjadhav99/card?utm_source=github&utm_medium=readme)
-
 - 📧 **Email:** aashutoshjadhav99@gmail.com
